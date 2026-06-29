@@ -1024,6 +1024,11 @@ h2.alert {
 .tooltip_alt {
   border-bottom: 1px dashed;
 }
+
+// remove the background logo from the chat panel as it makes it hard to read text
+.Layout__content {
+  background-image: none;
+}
 // OCULIS EDIT ADDITION END
 .fieldset_legend {
   background: hsl(0, 0%, 100%); // Chat background color
